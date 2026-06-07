@@ -1,0 +1,10 @@
+# PICO-8 build artifacts (generated; never source of truth)
+games/*/build/
+*.bak
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
